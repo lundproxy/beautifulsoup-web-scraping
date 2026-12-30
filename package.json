@@ -1,0 +1,23 @@
+{
+  "name": "lundproxy-beautifulsoup-web-scraping",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Extract workshop listings from HTML, keep free tickets distinct from missing prices, and reconcile duplicate cards with Beautiful Soup.",
+  "homepage": "https://lundproxy.github.io/beautifulsoup-web-scraping/",
+  "repository": "github:lundproxy/beautifulsoup-web-scraping",
+  "engines": {
+    "node": ">=24.2.0"
+  },
+  "scripts": {
+    "example": "python examples/extract.py",
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "preview": "node scripts/preview.js",
+    "pretest": "node scripts/preview.js",
+    "test": "python -m unittest discover -s test -v && node --test test/lab.test.js"
+  },
+  "devDependencies": {
+    "marked": "18.4.2",
+    "playwright": "1.66.1"
+  }
+}
